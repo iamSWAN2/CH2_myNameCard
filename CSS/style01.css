@@ -1,0 +1,53 @@
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+main {
+  background-color: antiquewhite;
+}
+#info {
+  padding: 200px;
+  margin: 50px;
+  background-color: aliceblue;
+}
+
+#introduce {
+  padding: 200px;
+  margin: 50px;
+  background-color: aliceblue;
+}
+
+#interests {
+  padding: 200px;
+  margin: 50px;
+  background-color: aliceblue;
+}
+
+#hobby {
+  padding: 200px;
+  margin: 50px;
+  background-color: aliceblue;
+}
+#pet {
+  padding: 200px;
+  margin: 50px;
+  background-color: aliceblue;
+}
+#contact {
+  padding: 200px;
+  margin: 50px;
+  background-color: aliceblue;
+}
+#guestbook {
+  padding: 200px;
+  margin: 50px;
+  background-color: aliceblue;
+}
+nav a {
+  text-decoration: none;
+  background-color: aquamarine;
+  border-radius: 15px;
+  padding: 7px 15px;
+  color: brown;
+}

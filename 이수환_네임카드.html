@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>이수환의 네임카드</title>
+    <link rel="stylesheet" href="CSS/style01.css" />
+  </head>
+  <body>
+    <header>
+      <h1>이수환 (Lee Soohwan)</h1>
+      <nav>
+        <p>
+          <a href="#info">기본 정보</a> | <a href="#introduce">소개</a> |
+          <a href="#interests">관심사</a> | <a href="#hobby">취미</a> |
+          <a href="#pet">반려 동물</a> | <a href="#contact">연락처</a> |
+          <a href="#guestbook">한마디</a>
+        </p>
+      </nav>
+      <hr />
+    </header>
+    <main>
+      <section id="info">
+        <article>
+          <h2>기본 정보</h2>
+          <img src="./images/luna1.png" alt="이수환의 프로필 사진" />
+          <table>
+            <tr>
+              <th>이름</th>
+              <td>이수환</td>
+            </tr>
+            <tr>
+              <th>생일</th>
+              <td>1991년 12월 23일</td>
+            </tr>
+            <tr>
+              <th>MBTI</th>
+              <td>ENFJ</td>
+            </tr>
+            <tr>
+              <th>지역</th>
+              <td>서울특별시 도봉구</td>
+            </tr>
+            <tr>
+              <th>목표</th>
+              <td>풀스택 스킬과 디자인 능력도 갖춘 AX 개발자로 취업하기</td>
+            </tr>
+          </table>
+          <hr />
+        </article>
+      </section>
+      <section id="introduce">
+        <article>
+          <h2>자기소개</h2>
+          <p>
+            AX 엔지니어를 배우러 온 이수환입니다. 서비스를 구현하는 것에
+            즐거움을 느껴 지원하게 되었습니다. 비전공자이지만 열심히 배워서
+            다양한 문제점들에 대한 효율적인 개선을 해나아가는 엔지니어가
+            되고싶습니다. 잘부탁드립니다.
+          </p>
+          <hr />
+        </article>
+      </section>
+      <section id="interests">
+        <article>
+          <h2>관심사</h2>
+          <ul>
+            <li>생성형 AI와 AX</li>
+            <li>최신 AI 소식 파악하기</li>
+            <li>UI / UX 디자인</li>
+          </ul>
+          <hr />
+        </article>
+      </section>
+      <section id="hobby">
+        <article>
+          <h2>취미</h2>
+          <h3>칵테일 공부</h3>
+          <p>아르바이트 하는 펍에서 칵테일 제조 연습을 합니다.</p>
+
+          <h3>영어 공부</h3>
+          <p>LLM 모델과 좋아하는 문법 교재를 활용해서 영어 공부를 합니다.</p>
+          <hr />
+        </article>
+      </section>
+      <section id="pet">
+        <article>
+          <h2>반려동물</h2>
+          <p>키우고 있는 동물이 없습니다.</p>
+          <hr />
+        </article>
+      </section>
+      <section id="contact">
+        <article>
+          <h2>연락처</h2>
+          <address>
+            이메일:
+            <a href="mailto:dj.stitch.s2@gmail.com">dj.stitch.s2@gmail.com</a>
+          </address>
+          <address>
+            GitHub:
+            <a href="https://github.com/iamSWAN2">github.com/iamswan2</a>
+          </address>
+        </article>
+      </section>
+      <section id="guestbook">
+        <article>
+          <h2>동기에게 한마디</h2>
+          <form action="#" method="post">
+            <fieldset>
+              <legend>방명록 남기기</legend>
+              <br />
+              <label for="nicknameId">닉네임</label><br />
+              <input
+                type="text"
+                id="nicknameId"
+                name="nickname"
+                placeholder="예: 코딩새싹"
+              /><br /><br />
+              <label for="firstlook">내 첫인상은?</label><br />
+              <select id="firstlook" name="firstlook">
+                <br /><br />
+                <option value="선택하세요" selected disabled>선택하세요</option>
+                <option value="차가움">차가움</option>
+                <option value="다정함">다정함</option>
+                <option value="무표정">무표정</option></select
+              ><br /><br />
+              <label for="message">응원 메시지</label><br />
+              <textarea
+                name="message"
+                id="message"
+                rows="3"
+                cols="40"
+                placeholder="함께 열심히 해봐요! "
+              ></textarea
+              ><br /><br />
+              <input type="checkbox" id="with_study" name="with_study" />
+              <label for="with_study">같이 스터디 하고싶어요</label><br /><br />
+              <button type="submit">남기기</button>
+              <button type="reset">지우기</button>
+            </fieldset>
+          </form>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <p><small>&copy;2026 이수환, 작성일: 2026-11-30</small></p>
+    </footer>
+  </body>
+</html>
