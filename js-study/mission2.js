@@ -105,10 +105,13 @@ const getWeekendFee = function (day) {
       return 0;
   }
 };
-//applyDiscount(fee, isMember, (hasCoupon = false)); 확인 질문 답변용 코드, 호이스팅으로 인해 Referenceerror가 납니다.
+// applyDiscount(fee, isMember, (hasCoupon = false)); 확인 질문 답변용 코드, 호이스팅으로 인해 Referenceerror가 납니다.
+
+// 화살표 함수 만들기
 const applyDiscount = (fee, isMember, hasCoupon = false) =>
   isMember ? Math.round(fee * 0.9) - (hasCoupon ? 5_000 : 0) : fee;
 
+// 함수 선언문으로 함수 만들기
 function calcFee(memberName, ageText, day, isMember, hasCoupon) {
   if (getBaseFee(Number(ageText)) === null)
     console.log(`${memberName}: 나이를 확인해 주세요.`);
