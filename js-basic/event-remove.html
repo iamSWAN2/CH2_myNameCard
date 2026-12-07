@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>이벤트 리스너 제거</title>
+  </head>
+  <body>
+    <button id="once-btn">단일 실행 버튼</button>
+    <script>
+      window.addEventListener("DOMContentLoaded", function () {
+        const onceButton = document.getElementById("once-btn");
+
+        function processEvent() {
+          alert("처리가 완료되었습니다.");
+          onceButton.removeEventListener("click", processEvent, false);
+        }
+
+        onceButton.addEventListener("click", processEvent, false);
+      });
+    </script>
+  </body>
+</html>

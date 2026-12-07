@@ -136,7 +136,6 @@ while (amount < 10000) {
   if (months === 12) break;
 }
 console.log(`${months}개월 뒤에 ${Math.round(amount)}원이 됩니다.`);
-return;
 console.clear();
 // 배열에서 값을 하나씩 추출
 const fruits = ["사과", "바나나", "귤"];
@@ -147,7 +146,7 @@ for (const fruit of fruits) {
 const score3 = [72, 95, 88, 64, 91];
 let sum = 0;
 let max = score3[0]; // 72
-
+op;
 for (const s of score3) {
   sum += s; // sum = sum + s;
   if (s > max) max = s;

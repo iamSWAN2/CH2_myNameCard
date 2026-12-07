@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>마우스 좌표 확인</title>
+  </head>
+  <body>
+    <div
+      id="pad"
+      style="
+        width: 300px;
+        height: 200px;
+        background-color: #f1f5f9;
+        border: 1px solid #cbd5e1;
+      "
+    >
+      이 영역 안에서 마우스를 움직이세요.
+    </div>
+    <p id="coords-log">좌표 데이터가 여기에 표시됩니다.</p>
+
+    <script>
+      window.addEventListener("DOMContentLoaded", function () {
+        const pad = document.getElementById("pad");
+        const log = document.getElementById("coords-log");
+
+        pad.addEventListener("mousemove", function (e) {
+          log.innerHTML = `
+                clientX/Y: (${e.clientX}, ${e.clientY})<br>
+                pageX/Y: (${e.pageX}, ${e.pageY})<br>
+                offsetX/Y: (${e.offsetX}, ${e.offsetY})
+                `;
+        });
+      });
+    </script>
+  </body>
+</html>

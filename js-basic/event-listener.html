@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>addEventListener 활용</title>
+  </head>
+  <body>
+    <div
+      id="click-box"
+      style="width: 100px; height: 100px; background-color: gray; color: white"
+    >
+      상자
+    </div>
+    <script>
+      window.addEventListener("DOMContentLoaded", function () {
+        const box = document.getElementById("click-box");
+
+        // 첫 번째 이벤트 리스너를 등록합니다
+        box.addEventListener(
+          "click",
+          function (e) {
+            e.currenTarget.style.backgroundColor = "royalblue";
+          },
+          false,
+        );
+
+        // 동일한 클릭 이벤트에 두 번째 리스너를 추가로 등록합니다
+        box.addEventListener("click", function () {
+          console.log("두 번째 리스너가 실행되었습니다.");
+        });
+      });
+    </script>
+  </body>
+</html>
