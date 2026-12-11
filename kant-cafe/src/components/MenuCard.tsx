@@ -1,5 +1,5 @@
 // 메뉴 카드 컴포넌트(Component)
-import type { Menu } from "./types";
+import type { Menu } from "../lib/beverageTypes";
 // useState Hook 가져오기
 
 // 이 컴포넌트가 받는 props 정의
