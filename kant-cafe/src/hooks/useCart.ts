@@ -30,7 +30,7 @@ export function useCart(): CartStore {
     } catch (e) {
       console.warn("저장 실패", e);
     }
-  }, cart);
+  }, [cart]);
 
   // 메뉴 추가 기능
   // 메뉴 담기 : 이전에 담기 메뉴가 있으면 수량 +1, 없으면 새로 추가
